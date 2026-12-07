@@ -26,6 +26,18 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json(), {"status": "ok"})
 
+    def test_blank_question_rejected_before_runtime(self) -> None:
+        with patch("api.get_runtime") as runtime:
+            response = TestClient(app).post("/ask", json={"question": "   "})
+        self.assertEqual(response.status_code, 422)
+        runtime.assert_not_called()
+
+    def test_oversized_question_rejected_before_runtime(self) -> None:
+        with patch("api.get_runtime") as runtime:
+            response = TestClient(app).post("/ask", json={"question": "x" * 2001})
+        self.assertEqual(response.status_code, 422)
+        runtime.assert_not_called()
+
     def test_ask_returns_answer_contract(self) -> None:
         retrieved = [
             RetrievedChunk(
@@ -61,3 +73,4 @@ class ApiTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

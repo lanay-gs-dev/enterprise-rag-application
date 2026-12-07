@@ -16,7 +16,7 @@ app = FastAPI(title="Enterprise RAG API", version="0.1.0")
 
 
 class AskRequest(BaseModel):
-    question: str = Field(min_length=1)
+    question: str = Field(min_length=1, max_length=2000, pattern=r"\S")
 
 
 class RetrievedChunkResponse(BaseModel):
@@ -65,3 +65,4 @@ def ask(request: AskRequest) -> AskResponse:
             for chunk in retrieved
         ],
     )
+
