@@ -10,7 +10,6 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import chromadb
 
 from enterprise_rag.models import DocumentChunk, RetrievedChunk
 
@@ -20,6 +19,7 @@ DEFAULT_PERSIST_DIR = "chroma_db"
 
 def get_client(persist_dir: str | Path = DEFAULT_PERSIST_DIR):
     """Create a persistent Chroma client."""
+    import chromadb
     return chromadb.PersistentClient(path=str(persist_dir))
 
 
@@ -99,3 +99,4 @@ def _metadata_for_chroma(chunk: DocumentChunk) -> dict[str, str | int | float | 
     for key, value in chunk.metadata.items():
         chroma_metadata[f"metadata_{key}"] = value
     return chroma_metadata
+

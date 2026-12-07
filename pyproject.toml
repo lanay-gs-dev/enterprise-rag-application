@@ -1,15 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "enterprise-rag-project"
-version = "0.1.0"
-description = "Enterprise RAG application with citations and refusal behavior."
+version = "0.2.0"
+description = "Explainable local retrieval, grounded answers and enterprise AI portfolio applications."
 requires-python = ">=3.10"
-dependencies = [
-    "chromadb",
-    "fastapi",
-    "sentence-transformers",
-    "streamlit",
-    "uvicorn",
-]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "httpx>=0.27,<1"]
+ui = ["streamlit>=1.36,<2"]
+vector = ["chromadb>=1,<2", "sentence-transformers>=3,<6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.ruff]
 line-length = 100

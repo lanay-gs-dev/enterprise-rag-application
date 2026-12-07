@@ -1,0 +1,258 @@
+{
+  "backend": "BM25-style lexical / extractive",
+  "cases": 25,
+  "passed": 24,
+  "citation_id_valid_cases": 25,
+  "results": [
+    {
+      "question": "Is multi-factor authentication required?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "All employees must use multi-factor authentication for company systems. [security-policy-2026::chunk-0000]"
+    },
+    {
+      "question": "Do employees have to use MFA?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "All employees must use multi-factor authentication for company systems. [security-policy-2026::chunk-0000]"
+    },
+    {
+      "question": "What security control is required for company systems?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": false,
+      "passed": false,
+      "answer": "Security exceptions must include an owner, expiration date, compensating controls, and approval from the Security team. [security-policy-2026::chunk-0000]"
+    },
+    {
+      "question": "Can employees share passwords in chat?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Passwords must not be shared through chat, email, tickets, or documents. [security-policy-2026::chunk-0000]"
+    },
+    {
+      "question": "Can passwords be sent through email?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Passwords must not be shared through chat, email, tickets, or documents. [security-policy-2026::chunk-0000]"
+    },
+    {
+      "question": "Where should customer data be stored?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Customer data must be stored only in approved systems. [security-policy-2026::chunk-0000]\nAccess to customer data requires a documented business reason and manager approval. [security-policy-2026::chunk-0000]\nSecurity incidents involving customer data must be escalated immediately to the [incident-response-playbook-2026::chunk-0000]"
+    },
+    {
+      "question": "Do employees need a business reason to access customer data?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Access to customer data requires a documented business reason and manager approval. [security-policy-2026::chunk-0000]\nVendors with access to customer data, payment systems, or employee records must [vendor-risk-review-2026::chunk-0000]"
+    },
+    {
+      "question": "Who approves access to customer data?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Vendors with access to customer data, payment systems, or employee records must [vendor-risk-review-2026::chunk-0000]\nAccess to customer data requires a documented business reason and manager approval. [security-policy-2026::chunk-0000]\n2 reports, data handling procedures, breach notification terms, and access [vendor-risk-review-2026::chunk-0000]"
+    },
+    {
+      "question": "What must security exceptions include?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Security exceptions must include an owner, expiration date, compensating controls, and approval from the Security team. [security-policy-2026::chunk-0000]\nVendor exceptions require Security approval, a risk owner, and an expiration [vendor-risk-review-2026::chunk-0000]"
+    },
+    {
+      "question": "Who approves security exceptions?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Security exceptions must include an owner, expiration date, compensating controls, and approval from the Security team. [security-policy-2026::chunk-0000]\nVendor exceptions require Security approval, a risk owner, and an expiration [vendor-risk-review-2026::chunk-0000]"
+    },
+    {
+      "question": "How many days per week can employees work remotely?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Employees may work remotely up to three days per week with manager approval. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "Do employees need manager approval to work remotely?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Employees may work remotely up to three days per week with manager approval. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "What are core collaboration hours based on?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Teams may define core collaboration hours based on business needs. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "How many vacation days do full-time employees receive?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Full-time employees receive fifteen paid vacation days per calendar year. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "Do unused vacation days roll over?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Unused vacation days do not roll over unless required by local law. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "When should employees report security incidents?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Employees should report security incidents to the Security team within one business day. [handbook-2026::chunk-0000]\nSecurity incidents involving customer data must be escalated immediately to the [incident-response-playbook-2026::chunk-0000]"
+    },
+    {
+      "question": "Where should security incidents be reported?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Security incidents involving customer data must be escalated immediately to the [incident-response-playbook-2026::chunk-0000]\nEmployees should report security incidents to the Security team within one business day. [handbook-2026::chunk-0000]"
+    },
+    {
+      "question": "How should urgent customer data incidents be handled?",
+      "expected_refusal": false,
+      "actual_refusal": false,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "Urgent incidents involving customer data should be escalated immediately. [handbook-2026::chunk-0000]\nSecurity incidents involving customer data must be escalated immediately to the [incident-response-playbook-2026::chunk-0000]"
+    },
+    {
+      "question": "What is the company travel reimbursement limit?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "What is the parental leave policy?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "How much is the annual bonus?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "What is the laptop replacement schedule?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "What are the office parking rules?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "What is the procurement approval threshold?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    },
+    {
+      "question": "What is the health insurance deductible?",
+      "expected_refusal": true,
+      "actual_refusal": true,
+      "retrieval_hit": true,
+      "citation_ids_valid": true,
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "I cannot answer that from the available documents."
+    }
+  ]
+}
