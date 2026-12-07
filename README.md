@@ -8,7 +8,7 @@ Hands-on Python applications for enterprise AI, data governance and controlled a
 | [Governance Workbench](projects/governance_workbench/README.md) | Metadata profiling, draft glossary, sensitive-column classification, quality recommendations and accountable ownership | `python3 projects/governance_workbench/server.py` |
 | [Agentic Service Desk](projects/agentic_service_desk/README.md) | Stateful tool use, policy/catalog integration, execution gates and review receipts | `python3 projects/agentic_service_desk/agent.py` |
 
-**Verified locally:** dependency-free core logic, command-line demos, actual HTTP handler workflows without network sockets, and the recorded lexical RAG evaluation. **Not yet verified here:** browser rendering, live local model inference, optional dependency integrations and current AWS deployment availability. See [validation and limits](docs/refresh-validation.md).
+**Verified locally:** dependency-free core logic, CLI demos, in-memory HTTP handler workflows and the recorded RAG evaluation. **Verified on GitHub Actions:** governance real-port HTTP, embedding, Chroma and FastAPI tests. **Not yet verified:** browser rendering, live local model inference and current AWS deployment availability. See [validation and limits](docs/refresh-validation.md).
 
 ## Run
 
@@ -50,7 +50,7 @@ uvicorn api:app --host 127.0.0.1 --port 8000
 streamlit run app.py
 ```
 
-FastAPI provides `/health` and `/ask`. The response includes answer text, citation IDs, refusal status and retrieved evidence. The API currently uses the lexical runtime. To experiment with the vector implementation, call `build_sample_index(path, backend='vector')`; this downloads a sentence-transformer model and uses Chroma. Optional integrations could not be installed locally during this refresh. Requirements are bounded, but a resolved lock and vulnerability scan remain pending.
+FastAPI provides `/health` and `/ask`. The response includes answer text, citation IDs, refusal status and retrieved evidence. The API currently uses the lexical runtime. To experiment with the vector implementation, call `build_sample_index(path, backend='vector')`; this downloads a sentence-transformer model and uses Chroma. Optional integrations could not be installed locally; their integration suite subsequently passed on GitHub Actions. Requirements are bounded, but a resolved lock and vulnerability scan remain pending.
 
 ## Evaluation and engineering decisions
 

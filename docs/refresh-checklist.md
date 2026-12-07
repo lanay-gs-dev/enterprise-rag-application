@@ -13,10 +13,14 @@
 - [x] Draft builder-first résumé/LinkedIn alignment and recommend substantive public pins.
 - [x] Review private Operations Intelligence project and record implementation gaps privately.
 - [x] Incremental GitHub commits; retain original profile README.
+- [x] Final public verification: 43 distinct application tests passed on GitHub Actions; RAG development evaluation 25/25.
+- [x] Private Operations Intelligence: Ruff and four existing tests passed after lint fixes.
+- [x] Private website: Hugo 0.165.0 source build succeeded, with a taxonomy-template warning.
 
 ## Blocked or awaiting verification
 
-- [ ] Full optional FastAPI/Chroma/embedding/Streamlit runtime validation: package download blocked by environment DNS/network restrictions.
+- [x] FastAPI, Chroma and embedding tests passed on GitHub Actions after local package-download restrictions blocked installation.
+- [ ] Optional Streamlit interfaces still need live UI validation.
 - [ ] Live Ollama inference and model quality evaluation: model/runtime unavailable here.
 - [x] Governance real-port HTTP integration verified by GitHub Actions; local socket binding remains prohibited.
 - [ ] Browser rendering and screenshots remain unverified.

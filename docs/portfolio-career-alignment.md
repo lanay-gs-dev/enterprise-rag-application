@@ -26,7 +26,7 @@ There are only two substantive public application repositories at present. Do no
 | Project | Architecture and technical decision | What to demonstrate | Limitation to explain |
 | --- | --- | --- | --- |
 | Governance Workbench | CSV profiler → explainable classification → glossary/quality recommendations → owned SQLite catalog | Duplicate identifier, invalid email, rule rationale, catalog registration and export | Rules need stewardship and classifier evaluation; optional local model is not yet live-tested |
-| Enterprise RAG | Validated metadata → chunks → permitted labels → lexical scoring → cited extraction/refusal | Ask supported and unsupported questions, inspect chunk ID and character offsets, show evaluation failure | Conservative extraction, limited development evaluation, no production identity |
+| Enterprise RAG | Validated metadata → chunks → permitted labels → lexical scoring → cited extraction/refusal | Ask supported and unsupported questions, inspect chunk ID and character offsets, explain evaluation limits | Conservative extraction, limited development evaluation, no production identity |
 | Agentic Service Desk | Planner/state loop → allowlisted policy and asset tools → evidence gate → draft action receipt | Trace tool sequence, reject unauthorized tools and exhaust step budget | Default planner is deterministic; local LLM mode needs live validation; adapters are synthetic |
 | Operations Insights | CSV validation → attendance/fee metrics → explainable outreach rules → idempotent queue → reviewer transitions | Repeat queue creation, approve and complete a task, inspect audit events | Estimated fees are not cash revenue; flags are not churn predictions; reviewer is not authenticated |
 
