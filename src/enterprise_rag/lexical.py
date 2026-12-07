@@ -5,7 +5,7 @@ from collections import Counter
 from enterprise_rag.models import RetrievedChunk
 STOP=set('a an the is are do does what which how when where who for to of in on and or be should must can have employees company'.split())
 def tokens(text):
-    text=text.lower().replace('mfa','multi factor authentication')
+    text=text.lower().replace('mfa','multi factor authentication').replace('must use','required')
     return [t.rstrip('s') for t in re.findall(r'[a-z0-9]+',text) if t not in STOP]
 
 def search(question,chunks,k=3,allowed_levels=('public','internal')):

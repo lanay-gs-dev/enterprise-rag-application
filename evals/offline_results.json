@@ -1,7 +1,7 @@
 {
   "backend": "BM25-style lexical / extractive",
   "cases": 25,
-  "passed": 24,
+  "passed": 25,
   "citation_id_valid_cases": 25,
   "results": [
     {
@@ -30,9 +30,9 @@
       "actual_refusal": false,
       "retrieval_hit": true,
       "citation_ids_valid": true,
-      "expected_text_in_answer": false,
-      "passed": false,
-      "answer": "Security exceptions must include an owner, expiration date, compensating controls, and approval from the Security team. [security-policy-2026::chunk-0000]"
+      "expected_text_in_answer": true,
+      "passed": true,
+      "answer": "All employees must use multi-factor authentication for company systems. [security-policy-2026::chunk-0000]\nSecurity exceptions must include an owner, expiration date, compensating controls, and approval from the Security team. [security-policy-2026::chunk-0000]"
     },
     {
       "question": "Can employees share passwords in chat?",

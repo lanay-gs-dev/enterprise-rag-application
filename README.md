@@ -54,7 +54,7 @@ FastAPI provides `/health` and `/ask`. The response includes answer text, citati
 
 ## Evaluation and engineering decisions
 
-The recorded development evaluation passes **24 of 25** existing golden questions. Citation IDs are valid in all cases; this is not a claim of 100% factual correctness. A security-control paraphrase remains falsely refused. See [recorded results](evals/offline_results.json) and [evaluation notes](docs/evaluation.md).
+The recorded development evaluation passes **25 of 25** existing golden questions. Citation IDs are valid in all cases; this is not a claim of 100% factual correctness. A required-control paraphrase regression is now covered; this small development set does not prove general answer quality. See [recorded results](evals/offline_results.json) and [evaluation notes](docs/evaluation.md).
 
 - Separate metadata, retrieval, generation and presentation so failures can be inspected.
 - Prefer a reproducible offline baseline before adding model and infrastructure dependencies.

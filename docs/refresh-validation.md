@@ -11,11 +11,11 @@
 
 ## Measured evidence
 
-`python3 evals/offline_eval.py` writes `evals/offline_results.json`: **24/25 existing golden cases passed**; all 25 cases had valid citation IDs (including empty citations for refusals). This is a small development dataset, not a held-out benchmark. ID validity does not establish answer entailment. One security-control paraphrase is refused despite retrieved evidence. The conservative extractive method can also quote related facts without fully resolving ambiguous questions.
+`python3 evals/offline_eval.py` writes `evals/offline_results.json`: **25/25 existing golden cases passed**; all 25 cases had valid citation IDs (including empty citations for refusals). This is a small development dataset, not a held-out benchmark. ID validity does not establish answer entailment. Required-control phrasing is normalized and covered by a regression test. The conservative extractive method can also quote related facts without fully resolving ambiguous questions.
 
-Generation tests: 4 passed; lexical/access/refusal tests: 4 passed; ingestion/chunking: 6 passed; mocked retrieval adapter: 2 passed. Governance: 5 passed, 1 live HTTP test skipped because socket binding is prohibited. Agent tools: 6 passed. The embedding, Chroma and FastAPI integration suite could not run locally because packages cannot be downloaded. CI has separate offline and integration jobs; check their actual status before claiming full-suite success.
+Generation tests: 4 passed; lexical/access/refusal tests: 5 passed; ingestion/chunking: 6 passed; mocked retrieval adapter: 2 passed. Governance: 5 passed, 1 live HTTP test skipped because socket binding is prohibited. Agent tools: 6 passed. The embedding, Chroma and FastAPI integration suite could not run locally because packages cannot be downloaded. CI has separate offline and integration jobs; check their actual status before claiming full-suite success.
 
-Live model inference and browser rendering are not verified. The current environment cannot install dependencies or bind an HTTP server. No screenshots are fabricated. The optional Streamlit interfaces are source implementations awaiting runtime verification.
+GitHub Actions additionally passed all six governance tests, including the real-port HTTP round trip. Live model inference and browser rendering are not verified. The current environment cannot install dependencies or bind an HTTP server. No screenshots are fabricated. The optional Streamlit interfaces are source implementations awaiting runtime verification.
 
 ## Security boundaries
 

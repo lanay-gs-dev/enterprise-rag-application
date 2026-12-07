@@ -11,6 +11,10 @@ class OfflineTests(unittest.TestCase):
     def test_answer_traceability(self):
         answer=answer_from_evidence('Is MFA required?',search('Is MFA required?',[self.chunk]))
         self.assertFalse(answer.refused);self.assertIn('[policy:1]',answer.text)
+    def test_security_control_paraphrase(self):
+        c=replace(self.chunk,text='All employees must use multi-factor authentication for company systems.')
+        q='What security control is required for company systems?'
+        self.assertFalse(answer_from_evidence(q,search(q,[c])).refused)
     def test_access_filter_before_ranking(self):
         self.assertEqual(search('MFA',[replace(self.chunk,metadata={'security_level':'confidential'})]),[])
     def test_irrelevant_and_injection_refused(self):

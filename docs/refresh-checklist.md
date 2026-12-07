@@ -18,10 +18,11 @@
 
 - [ ] Full optional FastAPI/Chroma/embedding/Streamlit runtime validation: package download blocked by environment DNS/network restrictions.
 - [ ] Live Ollama inference and model quality evaluation: model/runtime unavailable here.
-- [ ] Browser screenshots and real-port HTTP integration: local socket binding prohibited. Actual HTTP handlers are exercised with in-memory request streams.
+- [x] Governance real-port HTTP integration verified by GitHub Actions; local socket binding remains prohibited.
+- [ ] Browser rendering and screenshots remain unverified.
 - [ ] Locked dependency resolution and live CVE scan: package index access unavailable locally.
 - [ ] Profile pin changes: no pin-management operation in connected tools.
-- [ ] Fix remaining golden RAG paraphrase false refusal; add held-out evaluation and stronger entailment checks.
+- [ ] Add held-out RAG evaluation and stronger entailment checks; development cases now pass 25/25.
 - [ ] Revalidate prior AWS deployment availability: deliberately no infrastructure changes or paid resources.
 
 ## Future enhancements, not implemented claims

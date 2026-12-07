@@ -16,3 +16,5 @@ with (ROOT/'evals/golden_questions.csv').open() as f:
 report={'backend':'BM25-style lexical / extractive','cases':len(results),'passed':sum(r['passed'] for r in results),'citation_id_valid_cases':sum(r['citation_ids_valid'] for r in results),'results':results}
 (ROOT/'evals/offline_results.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='results'}))
+
+if report['passed'] != report['cases']: sys.exit(1)
